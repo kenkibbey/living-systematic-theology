@@ -24,7 +24,7 @@ You've reached the reference shelf. The earlier chapters walked through the proj
 - **[Revision Resistance Guide](../LST_REVISION_RESISTANCE_GUIDE.md)** — Public explanation of the evidence needed to resist an unsupported revision without preserving an unsupported doctrine.
 - **[Optional public AI Auditor Prompt](../LST_OFFICIAL_AI_AUDITOR_PROMPT.md)** — A prompt challengers may run themselves. It cannot reject a challenge.
 - **[Public challenge verdict template](../CHALLENGE_VERDICT_TEMPLATE.md)** — The record format for an adjudication.
-- **[Proposed four-AI review and its complete prompts](../REVIEW/README.md)** — The published **pilot**, separate from the currently adopted procedure.
+- [Four-role examination and complete prompts](../REVIEW/README.md)
 
 The source of current LST doctrine is the Systematic, not this guide, the Creed, a summary, or the result of a particular AI chat. Scripture has the final word.
 

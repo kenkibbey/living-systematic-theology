@@ -13,11 +13,11 @@ Living Systematic Theology is maintained by **Ken Kibbey** (GitHub account: **ke
 
 The distinction matters. A defender intentionally argues for an existing position. A neutral adjudicator should not be told to favor that position. Neither the defender nor an independent judge has the authority of Scripture.
 
-## The proposed independent arrangement
+## Four separate examinations
 
-A public **four-AI review pilot** has been documented but **has not yet been adopted as the operative challenge procedure**. The four roles are challenger-side advocate, LST defender, independent adjudicator, and independent verifier. **Any AI provider may perform a role** in its own conversation when it has sufficient evidence; the owner currently uses a separate **LST Defender Revision Resistance** project for the defense rather than T.A.I.T.'s private project instructions. No commercial AI can be proved perfectly unbiased.
+The Board examines substantive challenges. The four roles are challenger-side advocate, LST defender, independent adjudicator, and independent verifier. **Any AI provider may perform a role** in its own conversation when it has sufficient evidence; the defense uses a separate conversation outside the private T.A.I.T. project. No commercial AI can be proved perfectly unbiased.
 
-**All four proposed task prompts are publicly readable** in Step 6. The standalone defender receives its instructions from the published [Prompt B](../REVIEW/PROMPT_B_LST_DEFENDER.md), according to the owner. Examine each report's actual input and source-access record, rather than presuming hidden T.A.I.T. instructions or guaranteeing that any AI is fully isolated. The original Issue #33 ChatGPT defense used the earlier project-assisted arrangement; that historical attribution remains unchanged.
+**All four task prompts are publicly readable** in Step 6. The standalone defender receives its instructions from the published [Prompt B](../REVIEW/PROMPT_B_LST_DEFENDER.md), according to the owner. Examine each report's actual input and source-access record, rather than presuming hidden T.A.I.T. instructions or guaranteeing that any AI is fully isolated. The original Issue #33 ChatGPT defense used the earlier project-assisted arrangement; that historical attribution remains unchanged.
 
 A proposed independent AI finding is still fallible. Human responsibility for permission, archival, and publication does not disappear. The owner should not present a private preference as if it were an independent AI verdict. The Bible remains the judge of theological truth.
 

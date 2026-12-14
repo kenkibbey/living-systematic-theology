@@ -7,7 +7,7 @@
 <p align="center"><em>Biblical truth before institutional loyalty, with clear safeguards against bias</em></p>
 <p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
 
-**Status: proposed independent-review pilot, not current enacted policy.**
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 ## What we are trying to achieve
 
@@ -36,11 +36,11 @@ No commercially trained AI is provably neutral. Fresh sessions may still share t
 
 The owner, Ken Kibbey, controls GitHub/Drive access, privacy, publication, scheduling, historical archives, and the authorization of actual changes. These duties cannot honestly be called absent human control. **The owner is not supposed to privately replace the adjudicator's scriptural conclusions with his preferred theology.** If he disputes the outcome, he should publish his separate objection and biblical grounds for review.
 
-The proposed neutral AI can assess doctrine without a human acting as the secret theological referee, but its judgment is still a **fallible analysis**, not an inspired verdict or an autonomous authorization to alter someone else's accounts. If the owner declines to publish or implement a recommendation, the fact and reasons must remain visible rather than being passed off as the AI's verdict.
+The adjudicator can assess doctrine without a human acting as the secret theological referee, but its judgment is still a **fallible analysis**, not an inspired verdict or an autonomous authorization to alter someone else's accounts. If the owner declines to publish or implement a recommendation, the fact and reasons must remain visible rather than being passed off as the AI's verdict.
 
-## Boundary of the pilot
+## Scope
 
-This document does not retroactively convert previous GitHub issues into independent four-AI rulings. The currently published CONTRIBUTING procedure applies until an approved and verified change to the governing Drive documents and GitHub public rules. Neither privately held debate ledgers nor private conversations are inputs for the public adjudicator unless explicitly authorized and appropriate to disclose. Public claims should be independently supportable from the issue, Scripture, and identified source materials.
+This document does not retroactively convert previous GitHub issues into independent four-AI rulings. Neither privately held debate ledgers nor private conversations are inputs for the public adjudicator unless explicitly authorized and appropriate to disclose. Public claims should be independently supportable from the issue, Scripture, and identified source materials.
 
 ---
 

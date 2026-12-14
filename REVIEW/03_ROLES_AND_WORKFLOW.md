@@ -7,7 +7,7 @@
 <p align="center"><em>The challenger’s advocate, LST’s defender, an independent adjudicator, and a verifier</em></p>
 <p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
 
-**This is a proposed pilot. The published prompts at the end of this reading sequence are the reproducible task instructions.**
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 ## What each role actually does
 
@@ -20,7 +20,7 @@
 
 **The challenger remains a person with a voice.** They may use any AI, or none. **Prompt A is assigned to advocate for the *challenge*, not argue against the challenger.** The assigned AI must preserve the submitter's own claims and make any AI-added biblical arguments clearly attributable to that AI. Its role does not make it the submitter's authorized personal representative and is not a substitute for the challenger's own words. The original challenge and subsequent rebuttals are included in the judge's case packet, not rewritten by the defender as the only record.
 
-**Courtroom analogy and reusable prompts:** A is counsel for the challenger, B is counsel for LST, C is the independent judge, and D checks the judge's evidence. The public A/B/C/D prompts specify **roles only**. Each can be pasted into a separate chat and paired with its [required case packet](README.md#start-here--copy-and-paste-courtroom-workflow-role-only-prompts). GitHub publication is handled separately under the pilot runbook. **Any AI may be assigned to any role**; the roles, required evidence, and source disclosures stay the same. Fresh chats do not guarantee the absence of private account-level context; each examiner must disregard unrelated personal history where possible and disclose material context that cannot be excluded.
+**Courtroom analogy and reusable prompts:** A is counsel for the challenger, B is counsel for LST, C is the independent judge, and D checks the judge's evidence. The public A/B/C/D prompts specify **roles only**. Each can be pasted into a separate chat and paired with its [required case packet](README.md#start-here--copy-and-paste-courtroom-workflow-role-only-prompts). GitHub publication is handled separately under the publication runbook. **Any AI may be assigned to any role**; the roles, required evidence, and source disclosures stay the same. Fresh chats do not guarantee the absence of private account-level context; each examiner must disregard unrelated personal history where possible and disclose material context that cannot be excluded.
 
 ## Rotation and isolation
 
@@ -58,11 +58,11 @@ The **first-stage judge comparison** may label the competing propositions A/B ra
 
 For each disputed proposition the adjudicator must decide **(a) what the challenge established** and **(b) what positive biblical warrant the existing claim actually retains**. It must separately evaluate the proposed replacement. “The challenger failed to prove X” is *not* “LST proved Y.” “Both readings are possible” is *not* permission to append two contradictory doctrinal statements.
 
-### Continuing review during the pilot
+### Continuing review
 
-Substantive challenge issues remain **open and unlocked by default** as continuing topic records. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on the same issue without a fixed rebuttal-round limit or response deadline. The maintained summary records the present LST position and version, verdict or review status, evidence considered, verified changes, and unresolved questions separately from GitHub open/closed state.
+Substantive challenge issues remain **open and unlocked by default** as continuing topic records. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on the same issue at any time. The maintained summary records the present LST position and version, verdict or review status, evidence considered, verified changes, and unresolved questions separately from GitHub open/closed state.
 
-Human intake and owner approval for substantive revisions apply. The maintainer or an authorized human reviewer assesses later contributions; previously overlooked evidence or a material error can warrant renewed review and Revision Resistance. No immediate response or repeated full adjudication of repetitive comments is guaranteed. Link related issues and preserve distinct contributions before redirecting a duplicate. Administrative closure requires a recorded reason, and locking requires a separate moderation reason; theological disagreement does not justify either action. Acceptance alone does not close a topic, while an explicit closure request may be honored. Participation counts prove no doctrine. The [official procedure](../CONTRIBUTING.md#continuing-review-and-issue-status) governs these safeguards and preserves previously closed cases; reopening is a separate maintainer decision. The four-AI workflow remains an unadopted pilot.
+Human intake and owner approval for substantive revisions apply. The maintainer or an authorized human reviewer assesses later contributions; previously overlooked evidence or a material error can warrant renewed review and Revision Resistance. No immediate response or repeated full adjudication of repetitive comments is guaranteed. Link related issues and preserve distinct contributions before redirecting a duplicate. Administrative closure requires a recorded reason, and locking requires a separate moderation reason; theological disagreement does not justify either action. Acceptance alone does not close a topic, while an explicit closure request may be honored. Participation counts prove no doctrine. The [official procedure](../CONTRIBUTING.md#continuing-review-and-issue-status) governs these safeguards and preserves previously closed cases; reopening is a separate maintainer decision.
 
 ---
 

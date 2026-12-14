@@ -23,9 +23,23 @@ This GitHub repository is the public publication and challenge repository. It ex
 
 A GitHub issue, comment, vote, pull request, AI answer, theological tradition, or opinion does not become LST doctrine merely because it appears here.
 
-## Independent four-AI review: proposed public pilot
+## How the LST Biblical Review Board handles a challenge
 
-A [step-by-step public pilot guide](REVIEW/README.md) publishes the proposed four-role review process, public task prompts, and scriptural method. **Current owner-reported pilot setup (October 21, 2026):** future Prompt B examinations use a separate **LST Defender Revision Resistance** project with the public [Prompt B](REVIEW/PROMPT_B_LST_DEFENDER.md) as its assigned role instructions, not the private T.A.I.T./LST project instructions. Record actual prompt version, inputs, tool access, and any additional context if present; a standalone project does not guarantee perfect isolation or neutrality. **Historical exception:** the completed [Issue #33](https://github.com/kenkibbey/living-systematic-theology/issues/33) Prompt B examination did use the earlier T.A.I.T.-assisted context, and its original disclosure is preserved. The independent adjudicator and verifier remain separately instructed. **This pilot arrangement is not an amendment to current official challenge policy.** Existing submission and rebuttal rules continue unless separately approved and verified. No four-AI examination is called fully source-verified without an actual, documented verification.
+Anyone may challenge a specific claim. Scripture is the final authority. The Board uses four separate AI examinations. Administration keeps the record and has no vote. The maintainer remains responsible for decisions about LST.
+
+### What happens to your submission
+
+1. **Intake.** We preserve your original words, updates and proposed correction on the issue. We identify the exact LST version, passage, confidence level, sources and numbered questions. You and the maintainer can correct how your positions are stated. We record disagreements about scope. A missing decisive source leaves the affected question incomplete.
+2. **Examination.** In separate conversations A, the Challenger’s Advocate, presents your strongest fair case and labels added arguments. B, the LST Defender, receives A’s full report and corrections, tests the best case for retention and states what would warrant change. C, the Adjudicator, receives both reports and replies and weighs the challenge, existing claim and proposed replacement separately. D, the Verifier, checks all three reports against the sources and actual prompts. We disclose model, date, instructions, context and access limits. Shared models can share errors.
+3. **Verification.** We preserve the original reports. D returns a material objection to C for reconsideration. Correct upstream reports where needed and verify the new assessment again. If a material disagreement persists, the point remains unresolved and unverified. Neither role overrides the other. No vote settles a question.
+4. **Human responses.** Each person receives the same complete record and numbered findings. Each may endorse individual points, propose exact changes, dissent with reasons or reserve judgment. We record the date, wording, round and draft of each response. A finding is joint only when the maintainer and human challenger explicitly endorse identical wording for that point in that round and draft. Revised findings require fresh responses. An AI submission alone supplies no human endorsement.
+5. **Finalizing a round.** Allow each person 14 calendar days after documented receipt of the complete record to respond. If both respond sooner, the round may finish sooner. A missing response after that window is recorded as such. Silence implies no consent or concession. Preserve dissent and append late replies without erasing the earlier record. Without confirmed delivery, do not report that someone missed the window. An AI-only case can carry a separately attributed assessment without a joint finding.
+6. **Continuing discussion.** A finalized round may stay on an open issue. Later replies remain welcome. Previously unexamined relevant biblical evidence, a material source or reasoning error, or a substantially different argument capable of changing the finding warrants a new numbered round on the same issue. Repetition alone does not. Preserve previous findings, responses and corrections. Existing moderation and administrative exceptions still apply.
+7. **Revision.** Keep the AI recommendation, verification, human responses, joint findings and owner decisions separate. Show existing and proposed wording side by side with biblical justification and a Revision Resistance assessment. Only the owner can approve a specific change. Archive the prior version before implementing it, verify the released text against the approval and record the result. No recommendation or agreement automatically changes LST.
+
+This procedure applies prospectively. Historical cases retain their original status and attribution.
+
+[Examination guide and role prompts](REVIEW/README.md) · [Report archive](REVIEW/CASES/README.md) · [Round template](CHALLENGE_VERDICT_TEMPLATE.md)
 
 ## Stewardship, AI assistance, and independent review
 
@@ -120,7 +134,7 @@ New challenge Issues may be monitored and surfaced to the maintainer automatical
 
 ## Continuing Review and Issue Status
 
-Substantive challenge issues remain open and unlocked by default. Each issue is a continuing public record for examining and refining LST. There is no fixed rebuttal-round limit or response deadline. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on the same issue. Link related issues; a genuinely distinct challenge may receive its own linked issue.
+Substantive challenge issues remain open and unlocked by default. Each issue is a continuing public record for examining and refining LST. There is no limit on subsequent rebuttals. The 14-day response window concerns only the record for one round. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on the same issue. Link related issues; a genuinely distinct challenge may receive its own linked issue.
 
 Acceptance or withdrawal can end the original challenger's participation without closing the issue or preventing others from contributing. Human approval, historical preservation, appropriate versioning, and independent verification of governing and public changes remain required.
 
@@ -134,7 +148,7 @@ Administrative closure is exceptional and must have a recorded reason. A duplica
 
 Moderation is separate from adjudication. Spam, harassment, privacy violations, and persistent off-topic disruption may be moderated proportionately; locking requires a distinct, recorded moderation reason and is not a response to theological disagreement. Open issues do not promise unrestricted off-topic posting. Silence, acceptance, the number of comments or participants, and issue state prove no doctrine. Participation counts describe participation, not the strength or truth of a biblical case.
 
-Previously closed cases retain their recorded history; reopening is a separate maintainer decision. Preserve archived reports, historical policy entries, and closure notices. The proposed four-AI workflow remains a separate, unadopted pilot.
+Previously closed cases retain their recorded history; reopening is a separate maintainer decision. Preserve archived reports, historical policy entries, and closure notices.
 
 ## Pull Requests
 

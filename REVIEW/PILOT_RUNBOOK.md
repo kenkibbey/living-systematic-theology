@@ -3,11 +3,11 @@
   <img src="../assets/banners/review-pilotrunbook.svg" alt="Illustrated LST banner for Four-AI Independent Review — Pilot Test Register and Runbook" width="100%">
 </p>
 
-<h1 align="center">Four-AI Independent Review — Pilot Test Register and Runbook</h1>
-<p align="center"><em>A reproducible plan for testing the proposed independent-review process</em></p>
+<h1 align="center">Review quality checks and historical pilot register</h1>
+<p align="center"><em>Reproducible checks for the four roles</em></p>
 <p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
 
-**Status: PILOT NOT YET FULLY VERIFIED OR ADOPTED.** The owner now uses a standalone **LST Defender Revision Resistance** project configured with the published Prompt B instead of the earlier T.A.I.T.-assisted defender arrangement. The actual October 21 Issue #33 Role B report remains historically labeled project-assisted. All new reports identify their real inputs, access, and limitations; a separate project does not establish guaranteed independence. The current GitHub challenge rules remain official unless separately revised and verified.
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 ## Purpose
 
@@ -25,7 +25,7 @@ Test whether a structured four-role review improves the quality and independence
 6. **Publish the disagreement.** The verifier must identify material problems, not invent agreement. A major discrepancy means adjudication is not verified; a second visible examination may be necessary.
 7. **Evaluate the method itself.** Look for failure to concede a genuine LST error, failure to reject a poorly supported replacement, poor source work, unsupported lexical claims, excessive hedging, and inflation of doctrinal confidence.
 
-## Proposed initial cases
+## Historical test suggestions
 
 | Case | Why selected | Source |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Test whether a structured four-role review improves the quality and independence
 
 ## Public archive and original-issue comment routing
 
-**One substantive issue per challenge. Do not open a companion issue for full AI examinations.** The public GitHub issue remains the continuing topic record for submissions, status notices, official adjudication, and relevant contributions from any participant. Substantive issues remain open and unlocked by default, without a fixed rebuttal-round limit or response deadline. For each admitted review create a folder `REVIEW/CASES/ISSUE-XXXX/` (padded issue number), with `README.md` and **complete, separately attributed Markdown files** for Prompt A, B, C and D reports as each is verified. The current example is [Issue #33's case archive](CASES/ISSUE-0033/README.md).
+**One substantive issue per challenge. Do not open a companion issue for full AI examinations.** The public GitHub issue remains the continuing topic record for submissions, status notices, official adjudication, and relevant contributions from any participant. Substantive issues remain open and unlocked by default, at any time. For each admitted review create a folder `REVIEW/CASES/ISSUE-XXXX/` (padded issue number), with `README.md` and **complete, separately attributed Markdown files** for Prompt A, B, C and D reports as each is verified. The current example is [Issue #33's case archive](CASES/ISSUE-0033/README.md).
 
 **Maintain the current summary:** Record the present LST position and version, verdict or review status, main evidence and reasoning, verified changes, and unresolved questions, linking adjudications and revisions. Keep that summary distinct from the preserved history of earlier arguments and decisions and from GitHub open/closed state. A completed adjudication does not end contributions. Human assessment, Revision Resistance for material evidence or errors, and owner approval for substantive changes apply; no immediate response or repeated full adjudication of repetitive comments is guaranteed.
 

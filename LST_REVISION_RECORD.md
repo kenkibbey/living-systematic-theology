@@ -11,6 +11,17 @@ Current theological version: 2.9 (October 21, 2026)
 This document preserves doctrinal and methodological change history. Earlier entries reflect the formulations and operational circumstances at the time they were written; they are not independent present doctrine. The current LIVING_SYSTEMATIC_THEOLOGY governs current wording. Public presentation and housekeeping changes may be documented without automatically advancing the theological version.
 
 
+## REVISION 61
+Biblical Review Board procedure for substantive challenges
+December 14, 2026
+Classification: Non-doctrinal procedure. Theological version 2.9, prior verdicts and confidence grades remain unchanged.
+
+Revision Resistance. The existing maintainer-led review is faster and avoids giving correlated AI errors the appearance of a vote. It already permits corrections and protects open discussion. Its weakness is that one reviewer can frame both arguments and assess their own work without an independently recorded check. Separate reports expose omissions, preserve disagreement and allow readers to inspect what each party actually endorsed. The added work is justified for substantive challenges. Routine intake and simple editorial corrections remain distinct. Scripture governs the substance. This workflow is an administrative judgment, not a biblical mandate.
+
+Test and limits. Private retrospective exercises used separate conversations with a shared AI provider. Reading the reports in both orders tested sensitivity to presentation. Editorial, mixed-claim and missing-source checks, plus simulated response states, tested the handling of errors and consent. These exercises establish neither human peer review nor immunity from shared bias. No trial result is an official case disposition.
+
+Procedure. Administration has no vote. A represents the challenge, B tests retention, C adjudicates and D verifies. Preserve material objections, return them to C and recheck. Persistent disagreement remains unresolved and unverified. Only identical findings explicitly endorsed by both humans in the same round and draft are joint. Allow each 14 calendar days after receipt of the full record. Record dissent and nonresponse without assuming assent. Finalizing a round leaves later replies welcome. Material new evidence, error or argument can reopen examination on the same issue. Existing moderation safeguards continue. Any revision requires separate owner approval, archival preservation and verification. See CONTRIBUTING.md for the complete procedure.
+
 ## REVISION 55
 Open-ended public challenge review and issue continuity
 October 26, 2026 (owner's local date; authorization October 27 UTC)

@@ -24,7 +24,7 @@ Choose **one of four paths**. Each has its own table of contents and moves forwa
 | Your goal | Start here | What you'll find |
 | --- | --- | --- |
 | **📖 Read the theology** | **[Read LST →](THEOLOGY/README.md)** | Five-minute introduction, a confidence map, the Creed, and the complete Systematic |
-| **⚖️ Challenge a claim** | **[Challenge LST →](CHALLENGE/README.md)** | How to submit a challenge, the governing biblical method, actual rules, and the separate four-AI **pilot** |
+| **⚖️ Challenge a claim** | **[Challenge LST →](CHALLENGE/README.md)** | How to submit a challenge, the governing biblical method, actual rules, and the four-role review procedure |
 | **🕮 See what changed** | **[Explore the history →](HISTORY/README.md)** | Doctrinal changes, the full Revision Record, and release/version information |
 | **💬 Join the conversation** | **[Discuss Scripture →](https://github.com/kenkibbey/living-systematic-theology/discussions)** | Ask Bible questions, explore interpretations, and share ideas without filing a formal challenge |
 
@@ -32,13 +32,13 @@ Choose **one of four paths**. Each has its own table of contents and moves forwa
 
 **Challenge issues are continuing topic records.** Substantive issues remain open and unlocked by default. Any contributor may add relevant evidence, arguments, questions, or corrections without a fixed reply limit or response deadline. A maintained summary records the present position, review status or verdict, evidence, and unresolved questions separately from the issue's open state. See the [continuing review rules](CONTRIBUTING.md#continuing-review-and-issue-status) for human review, administrative exceptions, and moderation.
 
-The published four-AI guide is **an unadopted pilot**, not the official review procedure. Its four complete proposed AI task prompts are public. A judge's AI output is never divine authority or independent human peer review.
+The [LST Biblical Review Board](REVIEW/README.md) uses four separately instructed AI roles for substantive challenges. Read the [rules for findings and responses](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge). AI has no theological authority.
 
 ## What makes LST different?
 
 Other Christian projects have pursued open-source theological discussion, revisable confessions, collaborative scriptural research, and publicly accountable revisions. LST does not claim to have invented those ideas.
 
-What distinguishes its **documented working approach** is the **combination** of a continuously maintained systematic theology, explicit distinctions in doctrinal confidence, a strongest-case-for-retention test before revision, preserved superseded versions, public biblical challenges, and a traceable Revision Record. The four-AI judicial-style review remains a **pilot**, not the adopted challenge policy.
+What distinguishes its **documented working approach** is the **combination** of a continuously maintained systematic theology, explicit distinctions in doctrinal confidence, a strongest-case-for-retention test before revision, preserved superseded versions, public biblical challenges, and a traceable Revision Record.
 
 **[Read the source-checked comparison: How Distinctive Is Living Systematic Theology? →](RESEARCH/COMPARATIVE_STUDY_OF_REVISABLE_THEOLOGY_2026-10-21.md)**
 

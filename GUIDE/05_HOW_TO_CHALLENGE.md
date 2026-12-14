@@ -29,12 +29,12 @@ Each issue should have a maintained summary of the present LST position and vers
 
 The [continuing review rules](../CONTRIBUTING.md#continuing-review-and-issue-status) explain exceptional administrative closure and separate moderation. Duplicates are checked for distinct evidence or arguments and material contributions preserved before redirection. Acceptance alone does not close a topic; an explicit closure request may be honored with a recorded reason. Theological disagreement does not justify locking. Silence, acceptance, participation counts, and issue state prove no doctrine. Previously closed cases retain their recorded history, with reopening a separate maintainer decision.
 
-**The four-AI independent procedure described in Step 6 is currently a pilot proposal**, not a retroactive claim about past issues and not yet a substitute for these rules.
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 When you finish the reading guide, **Step 7 provides direct links** to the GitHub Issues page, challenge instructions, optional public AI auditor, verdict template, and the other official documents. The public record should make it possible to understand a judgment without trusting hidden conversations. Private Facebook discussions and Thread Ledgers are not published as substitutes for independently cited biblical evidence.
 
 ---
 
-**[Continue → Step 6: The Proposed Four-AI Review, Including All Prompts](../REVIEW/README.md)**
+**[Continue → Step 6: Four-role review, Including All Prompts](../REVIEW/README.md)**
 
 [Return to Start Here / Table of Contents ↑](../README.md#start-here)

@@ -158,7 +158,7 @@ Maintain this summary separately from the preserved history of earlier arguments
 - **GitHub state:** Open by default / exceptional administrative closure with recorded reason
 - **Moderation status, if applicable:** Record any locking reason separately
 
-Substantive challenge issues remain open and unlocked by default. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on this same issue, without a fixed rebuttal-round limit or response deadline. Apply the [continuing review procedure](CONTRIBUTING.md#continuing-review-and-issue-status): the maintainer or an authorized human reviewer assesses later contributions, and renewed review and Revision Resistance may be warranted by materially new or previously overlooked evidence, a misread passage, a material factual or source error, or a substantive defect in the reasoning. Repetition alone does not require a full adjudication, and no immediate response is guaranteed; show queued or deferred review and its reason when practicable. Acceptance or withdrawal may end the original challenger's participation while the topic record remains available to others. Silence, acceptance, participation counts, and issue state prove no doctrine.
+Substantive challenge issues remain open and unlocked by default. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on this same issue, at any time. Apply the [continuing review procedure](CONTRIBUTING.md#continuing-review-and-issue-status): the maintainer or an authorized human reviewer assesses later contributions, and renewed review and Revision Resistance may be warranted by materially new or previously overlooked evidence, a misread passage, a material factual or source error, or a substantive defect in the reasoning. Repetition alone does not require a full adjudication, and no immediate response is guaranteed; show queued or deferred review and its reason when practicable. Acceptance or withdrawal may end the original challenger's participation while the topic record remains available to others. Silence, acceptance, participation counts, and issue state prove no doctrine.
 
 ## 11. Versioning and Public Record
 
@@ -177,3 +177,14 @@ Use a **minor increment** when the challenge materially refines LST without reve
 If the challenge is **NOT SUSTAINED**, publish the reasons and invite relevant contributions on the same open issue. If it is **UNRESOLVED**, state the unresolved questions clearly in the maintained summary; elapsed time does not settle the underlying doctrine.
 
 Administrative closure requires a documented reason under the [administrative closure rules](CONTRIBUTING.md#administrative-closure). Inspect duplicates for distinct arguments or evidence, preserve any material contribution in the continuing issue or a linked public record, and link the canonical issue with the reason for redirection before closing. Misplaced matters may be redirected with a link or explanation; an explicit request to close a resolved or withdrawn case may be honored. Acceptance alone is not a closure request. Locking is a separate moderation action requiring its own recorded reason; theological disagreement does not justify it. Previously closed cases retain their recorded history, with reopening a separate maintainer decision.
+
+## Round record
+
+- Issue, round, cutoff, version, numbered points, draft and sources
+- A, B, C and D report links, revisions, disagreements and limitations
+- AI recommendation and verification per point
+- Complete record received by each party, date and individual 14-day window
+- Each response verbatim, date, draft, dissent, reservations and late replies
+- Joint wording only where both humans explicitly endorsed it
+- Round status and issue status separately
+- Owner decision, before and after wording, biblical grounds, Revision Resistance, archive and release verification

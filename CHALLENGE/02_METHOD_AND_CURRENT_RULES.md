@@ -7,7 +7,7 @@
 <p align="center"><em>The text in context comes first; both sides face the same standard</em></p>
 <p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
 
-This is the public explanation of LST's **current** approach, not the independent four-AI pilot. The current Systematic governs theology, and [CONTRIBUTING](../CONTRIBUTING.md) contains the **binding public challenge and continuing review rules**.
+This is the public explanation of LST's **current** approach. The current Systematic governs theology, and [CONTRIBUTING](../CONTRIBUTING.md) contains the **binding public challenge and continuing review rules**.
 
 ## How Scripture is interpreted
 
@@ -31,7 +31,7 @@ Distinguish: proven doctrine with a weak argument; overconfident but still possi
 
 ## The official public procedure
 
-The maintainer handles issue intake and official publishing. Reasoned adjudications are published with sources, limitations, objections, and a verdict: **sustained, partially sustained, not sustained, or unresolved**. Substantive challenge issues remain **open and unlocked by default** as continuing topic records. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on the same issue, without a fixed rebuttal-round limit or response deadline. Link related issues and give a genuinely distinct challenge its own linked issue when needed.
+The maintainer handles issue intake and official publishing. Reasoned adjudications are published with sources, limitations, objections, and a verdict: **sustained, partially sustained, not sustained, or unresolved**. Substantive challenge issues remain **open and unlocked by default** as continuing topic records. Any contributor may add relevant biblical arguments, objections, corrections, sources, or questions on the same issue, at any time. Link related issues and give a genuinely distinct challenge its own linked issue when needed.
 
 Maintain a clearly identified summary of the present LST position and version, verdict or review status, evidence considered, verified changes, and unresolved questions. Theological verdict, review stage, and GitHub open/closed state are separate. Later contributions receive human assessment; materially new or previously overlooked evidence or a material error can warrant renewed review and Revision Resistance. There is no guaranteed immediate response or duty to repeat a full adjudication for repetitive comments. Human approval is required for substantive LST revisions.
 
@@ -44,10 +44,10 @@ The established detailed rules, optional tools, and public response structure ar
 - [Optional, complete public AI Auditor Prompt](../LST_OFFICIAL_AI_AUDITOR_PROMPT.md)
 - [Public verdict template](../CHALLENGE_VERDICT_TEMPLATE.md)
 
-A four-AI independent role-based method has been **proposed** and its four prompts published. It is not yet adopted. The governing current review and the proposed experimental review must not be confused.
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 ---
 
-**[Continue → Optional: Four-AI Public Pilot](../REVIEW/README.md)**
+**[Continue → Four-role review](../REVIEW/README.md)**
 
 [Return to Challenge Contents ↑](README.md) · [Main Start Here ↑](../README.md#start-here)

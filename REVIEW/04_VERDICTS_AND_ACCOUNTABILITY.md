@@ -35,11 +35,11 @@ The human repository owner still manages access, sensitive data, version history
 
 An AI recommendation is not a completed file change. If approved, a governing change must first preserve the prior state in Old Systematics, update the current Drive document, update the Revision Record where warranted, verify the Drive state, and independently publish and verify corresponding GitHub changes.
 
-## This is a public pilot design
+## Human responses and revision
 
-The current official process remains the one published in the existing GitHub challenge rules until the pilot is tested, a methodology revision is examined under Revision Resistance, the repository owner authorizes the change, the governing Drive materials are archived/updated, and the GitHub policy is synchronized and verified. Prior cases do not become independent four-model verdicts retroactively.
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
-The following four chapters are the **full proposed reusable task prompts**. Each is public so challengers can reproduce and criticize it. In actual runs, pin the prompt version and record all further material instructions and input limitations.
+The following four chapters are the **full reusable task prompts**. Each is public so challengers can reproduce and criticize it. In actual runs, pin the prompt version and record all further material instructions and input limitations.
 
 ---
 

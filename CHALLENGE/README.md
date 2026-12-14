@@ -19,9 +19,9 @@ Substantive challenge issues remain **open and unlocked by default** as continui
 | --- | --- | --- |
 | 1 | [Bring a Biblical Challenge](01_SUBMIT_A_CHALLENGE.md) | What a useful challenge contains and how to submit |
 | 2 | [Interpretation and Review Rules](02_METHOD_AND_CURRENT_RULES.md) | Current biblical interpretive method, Revision Resistance, responses and publication safeguards |
-| Optional | [Proposed Four-AI Independent Review](../REVIEW/README.md) | The **unadopted pilot** and all four published AI prompts |
+| 3 | [Four-role review](../REVIEW/README.md) | How to inspect the four reports and respond |
 
-**Important:** Step 2 explains the **current official process**. The separate four-AI guide is an openly proposed design and has not yet independently adjudicated earlier GitHub issues.
+See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 ---
 
