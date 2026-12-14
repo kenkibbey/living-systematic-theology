@@ -17,6 +17,16 @@ Living Systematic Theology (**LST**) is a fallible attempt to state what the Bib
 
 *This is a brief orientation derived from the Creed's Short Rule, not a substitute for the current Creed or Systematic.*
 
+## Meet T.A.I.T. | The AI Theologian
+
+T.A.I.T. is an AI theological research and discussion assistant built around the current version of [Living Systematic Theology](LIVING_SYSTEMATIC_THEOLOGY.md).
+
+Use T.A.I.T. to explore Scripture, compare interpretations, challenge theological conclusions, and examine the biblical evidence behind LST’s positions. As with LST itself, **Scripture is the final authority.**
+
+T.A.I.T. draws on LST to help you study a question. The [LST Biblical Review Board](REVIEW/README.md) examines formal challenges through four separate AI roles.
+
+**[Visit TheAITheologian.com](https://theaitheologian.com/)**
+
 ## Start Here
 
 Choose **one of four paths**. Each has its own table of contents and moves forward with **Continue → Next** and **Return to Contents ↑** at the end of each chapter.
