@@ -8,6 +8,11 @@ The GitHub challenge **issue itself** is the only public issue created for each 
 | --- | --- | --- |
 | [Issue #33 — LST v2.7 theological coverage](https://github.com/kenkibbey/living-systematic-theology/issues/33) | [Issue #33: all published complete reports and provenance](ISSUE-0033/README.md) | A/B/C/D reports archived; Gemini D source verification incomplete; verdict PARTIALLY SUSTAINED; issue closed and unlocked |
 | [Issue #35 — LST v2.8 confidence challenge: eternal conscious punishment](https://github.com/kenkibbey/living-systematic-theology/issues/35) | [Issue #35: complete reports, public adjudication, and provenance](ISSUE-0035/README.md) | **Owner-adopted ruling published:** promotion NOT SUSTAINED; Chapter 23 wording/coverage PARTIALLY SUSTAINED; LST 2.9 / Revision 50 synchronized; both final-punishment interpretations remain ARGUED POSSIBILITY without comparative preference. **Closed and unlocked** following the [owner-challenger’s express acceptance and request for closure](https://github.com/kenkibbey/living-systematic-theology/issues/35#issuecomment-6332676519). |
+| [#41 · Election and foreseen faith](https://github.com/kenkibbey/living-systematic-theology/issues/41) | [0041-R01 · Reports and findings](ISSUE-0041/README.md) | Partially sustained. Maintainer endorsed. Issue open. |
+| [#42 · Irreversible judgment and reconciliation](https://github.com/kenkibbey/living-systematic-theology/issues/42) | [0042-R01 · Reports and findings](ISSUE-0042/README.md) | Sustained for clarification. Maintainer endorsed. Issue open. |
+| [#43 · The sincere call and hardening](https://github.com/kenkibbey/living-systematic-theology/issues/43) | [0043-R01 · Reports and findings](ISSUE-0043/README.md) | Existing position retained. Maintainer endorsed. Issue open. |
+| [#44 · Divine drawing in John 6 and John 12](https://github.com/kenkibbey/living-systematic-theology/issues/44) | [0044-R01 · Reports and findings](ISSUE-0044/README.md) | Sustained for expanded coverage. Maintainer endorsed. Issue open. |
+| [#45 · Creed scope and duplicated wording](https://github.com/kenkibbey/living-systematic-theology/issues/45) | [0045-R01 · Reports and findings](ISSUE-0045/README.md) | Editorial correction supported. Maintainer endorsed. Issue open. |
 
 ## Archive standard
 
