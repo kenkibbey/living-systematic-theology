@@ -43,6 +43,10 @@ Each role needs an explicit, source-backed case packet:
 
 The **first-stage judge comparison** may label the competing propositions A/B rather than LST/challenger *when doing so is practicable and does not hide critical context*. The second stage reveals current LST text and confidence so that the judge can assess whether it deserves retaining, strengthening, qualifying, or overturning. Position-order reversal is a useful additional check when feasible.
 
+## Who coordinates the four roles?
+
+ChatGPT (Codex) serves as the nonvoting Board administrator. It gives each examiner the relevant source packet and complete preceding reports, records verification objections and corrections, and tracks each participant’s response to the same numbered findings. [The governing rules](../CONTRIBUTING.md#who-oversees-the-review) define the administrator’s responsibilities and limits.
+
 ## A full challenge, in sequence
 
 1. The issue is filed publicly; the challenger may use an AI to argue as strongly as desired.

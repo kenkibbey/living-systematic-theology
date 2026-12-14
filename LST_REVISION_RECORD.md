@@ -11,6 +11,11 @@ Current theological version: 2.9 (October 21, 2026)
 This document preserves doctrinal and methodological change history. Earlier entries reflect the formulations and operational circumstances at the time they were written; they are not independent present doctrine. The current LIVING_SYSTEMATIC_THEOLOGY governs current wording. Public presentation and housekeeping changes may be documented without automatically advancing the theological version.
 
 
+## REVISION 62
+Administration of the Biblical Review Board
+December 14, 2026
+Ken Kibbey designated ChatGPT (Codex) to oversee the four-role review process. Dividing responsibility for handoffs between the owner and administrator risked missed corrections and conflicting records. One administrator now coordinates the review and preserves the record. The four examiners retain their separate assignments. The administrator has no vote, and the owner retains publication and revision authority. This administrative clarification leaves Revision 61’s sign-off rules, prior findings and theological version 2.9 unchanged.
+
 ## REVISION 61
 Biblical Review Board procedure for substantive challenges
 December 14, 2026

@@ -53,7 +53,7 @@ Read each chapter through, then use its **Continue** link at the *end*. To go el
 2. **The AI assigned Prompt B** defends current LST as strongly as Scripture honestly permits and must concede a real defeat.
 3. A **fresh, separately prompted AI** weighs the strongest arguments of both sides, **without being told to preserve LST**.
 4. A **different model in a fresh session** checks the adjudicator's source work, hidden assumptions, fairness, and conclusions.
-5. The recommendation, verification, disagreements, and remaining uncertainties are publicly recorded. The repository owner carries out administration and verified publication; a private personal preference cannot be relabeled an independent finding.
+5. The recommendation, verification, disagreements, and remaining uncertainties are publicly recorded. ChatGPT (Codex) coordinates the four examinations and preserves the record without a vote. Ken Kibbey retains publication and revision authority. See [who oversees the review](../CONTRIBUTING.md#who-oversees-the-review).
 
 **Role choice:** The person running the review may select **any AI for A, B, C, or D**. Each role must operate in a separate conversation, with full source packets and disclosed limitations. Different providers can reduce shared-model bias when available, but the public prompts do not require a specific brand. No model's output is theological authority.
 

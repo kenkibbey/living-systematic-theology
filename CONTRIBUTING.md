@@ -25,7 +25,13 @@ A GitHub issue, comment, vote, pull request, AI answer, theological tradition, o
 
 ## How the LST Biblical Review Board handles a challenge
 
-Anyone may challenge a specific claim. Scripture is the final authority. The Board uses four separate AI examinations. Administration keeps the record and has no vote. The maintainer remains responsible for decisions about LST.
+Anyone may challenge a specific claim. Scripture is the final authority. The Board uses four separate AI examinations.
+
+### Who oversees the review
+
+Ken Kibbey has designated ChatGPT (Codex) as the LST Biblical Review Board administrator. Once the maintainer admits a challenge, the administrator oversees the round from intake through final documentation. It prepares the source packet, coordinates four separate examiner conversations, transfers complete reports and corrections, returns disputed findings for rechecking, and tracks delivery, responses, dissent and unresolved questions. It keeps a record of the models and sources actually used.
+
+The administrator has no vote. It cannot substitute its own finding, endorse a point for a participant or approve an LST revision. Ken retains authority over admission, publication and changes to LST.
 
 ### What happens to your submission
 
