@@ -1,0 +1,92 @@
+name: T.A.I.T. public reading guide
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+permissions:
+  issues: write
+concurrency:
+  group: tait-guide-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  guide:
+    if: >-
+      github.repository == 'kenkibbey/living-systematic-theology' &&
+      !github.event.issue.pull_request &&
+      github.event.sender.type == 'User' &&
+      github.actor != github.repository_owner &&
+      github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Answer exact navigation questions only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import json, os, re, urllib.request
+          from datetime import datetime, timezone
+          repo = 'kenkibbey/living-systematic-theology'
+          web = 'https://github.com/' + repo
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args):
+                  return None
+          def request(path, body=None):
+              url = 'https://api.github.com/repos/' + repo + '/issues/' + path
+              req = urllib.request.Request(url, headers={
+                  'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                  'Content-Type': 'application/json', 'User-Agent': 'TAIT-guide'})
+              data = None if body is None else json.dumps({'body':body}).encode()
+              with urllib.request.build_opener(NoRedirect).open(req, data, timeout=10) as response:
+                  return json.load(response)
+          def answer(event):
+              number = int(event['issue']['number'])
+              if 41 <= number <= 45 or event.get('repository',{}).get('full_name') != repo:
+                  return
+              comment = event.get('comment')
+              item = comment or event['issue']
+              if event['action'] != ('created' if comment else 'opened'):
+                  return
+              user = item['user']
+              if user['type'] != 'User' or user['login'].lower() == 'kenkibbey' or user['id'] != event['sender']['id']:
+                  return
+              age = (datetime.now(timezone.utc)-datetime.fromisoformat(item['created_at'])).total_seconds()
+              if not 0 <= age <= 1800 or item['updated_at'] != item['created_at']:
+                  return
+              text = ' '.join((item.get('title','')+' '+(item.get('body') or '')).lower().split()).rstrip('?.!')
+              routes = [
+                  (r'where (?:can i (?:find|read)|is) (?:the )?(?:lst )?(?:creed|systematic|theology)', 'You can find the Creed and the full Systematic in the [LST reading guide]', '/blob/main/THEOLOGY/README.md'),
+                  (r'where (?:can i (?:find|read)|is) (?:the )?(?:lst )?revision record', 'The [history page] includes the Revision Record', '/blob/main/HISTORY/README.md'),
+                  (r'where can i ask (?:a )?(?:bible|biblical) questions?', 'For an open Bible question, start with the [welcome discussion]', '/discussions/38'),
+                  (r'(?:how|where) (?:do|can) i (?:file|submit) a (?:formal )?challenge', 'The [contribution guide] explains how to file a formal challenge through Issues', '/blob/main/CONTRIBUTING.md')]
+              for pattern, message, link in routes:
+                  if re.fullmatch(pattern,text):
+                      break
+              else:
+                  return
+              path = str(number)
+              issue = request(path)
+              if (issue['id'] != event['issue']['id'] or issue['state'] != 'open' or issue['locked']
+                  or 'pull_request' in issue or issue['labels'] or issue['comments'] > 100
+                  or re.search(r'challenge|correction|review board|verdict',issue['title'],re.I) and comment):
+                  return
+              if comment:
+                  replies = request(path+'/comments?per_page=100')
+                  if not replies or len(replies) != issue['comments'] or replies[-1]['id'] != item['id']:
+                      return
+                  if any('<!-- tait-guide-v1 -->' in (r.get('body') or '') for r in replies):
+                      return
+                  live = replies[-1]
+              else:
+                  if issue['comments']:
+                      return
+                  live = issue
+              if any(live.get(k) != item.get(k) for k in ('id','title','body','updated_at')) or live['user']['id'] != user['id']:
+                  return
+              reply = message.replace(']',']('+web+link+')')+'. — T.A.I.T. (AI)\\n\\n<!-- tait-guide-v1 -->'
+              result = request(path+'/comments',reply)
+              print('Posted',result['html_url'])
+          if __name__ == '__main__':
+              with open(os.environ['GITHUB_EVENT_PATH']) as f:
+                  answer(json.load(f))
