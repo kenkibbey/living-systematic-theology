@@ -9,6 +9,8 @@
 
 This template governs the public disposition of challenges submitted through the Living Systematic Theology GitHub repository.
 
+**New rounds under the [five-role procedure](REVIEW/PROMPT_E_BEREAN.md)** — Record the round, date, judge session and source snapshot, A–D and supplements, response dates or pending delivery, dissent, judgment and reasons per point, reopening conditions, Ken’s yes/no/pending decision on the identified Berean judgment, and separate implementation status. Label pending judgments explicitly. Preserve earlier rounds under their original rules.
+
 A verdict does not become authoritative merely because it is written by an AI, maintainer, contributor, or theological tradition. Scripture remains the final authority. The current governing LST documents in the private Google Drive working repository remain the project's source of truth until an approved revision is incorporated there under the normal versioning rules.
 
 ## Challenge

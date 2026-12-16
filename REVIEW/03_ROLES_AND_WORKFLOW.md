@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="../assets/banners/review-03rolesandworkflow.svg" alt="Illustrated LST banner for 3. Four AI Roles and the Review Workflow" width="100%">
+  <img src="../assets/banners/review-03rolesandworkflow.svg" alt="Illustrated LST banner for 3. Four Examiners and the Final Judge" width="100%">
 </p>
 
 <h1 align="center">3. Four AI Roles and the Review Workflow</h1>
@@ -17,10 +17,11 @@ See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-h
 | B: LST defender | User's choice | Defend the current wording with the strongest *positive* biblical case; answer every material objection; acknowledge whatever fails | No |
 | C: Independent adjudicator | User's choice | Compare the strongest cases under the same interpretive standards, including direct biblical evidence, unresolved problems, and actual doctrinal confidence | Makes a **reasoned proposed finding**, subject to verification |
 | D: Independent verifier | User's choice | Independently recheck controlling texts, sources, both sides' omissions, bias, and whether C's finding follows; flag reasons for reconsideration | No automatic rubber stamp or invisible veto |
+| E: [Berean](PROMPT_E_BEREAN.md) | Separate AI judge | Recheck sources, review A–D and human responses, explain each decision | Final AI judgment. Ken accepts or declines it |
 
 **The challenger remains a person with a voice.** They may use any AI, or none. **Prompt A is assigned to advocate for the *challenge*, not argue against the challenger.** The assigned AI must preserve the submitter's own claims and make any AI-added biblical arguments clearly attributable to that AI. Its role does not make it the submitter's authorized personal representative and is not a substitute for the challenger's own words. The original challenge and subsequent rebuttals are included in the judge's case packet, not rewritten by the defender as the only record.
 
-**Courtroom analogy and reusable prompts:** A is counsel for the challenger, B is counsel for LST, C is the independent judge, and D checks the judge's evidence. The public A/B/C/D prompts specify **roles only**. Each can be pasted into a separate chat and paired with its [required case packet](README.md#start-here--copy-and-paste-courtroom-workflow-role-only-prompts). GitHub publication is handled separately under the publication runbook. **Any AI may be assigned to any role**; the roles, required evidence, and source disclosures stay the same. Fresh chats do not guarantee the absence of private account-level context; each examiner must disregard unrelated personal history where possible and disclose material context that cannot be excluded.
+**Courtroom analogy and reusable prompts:** A is counsel for the challenger, B is counsel for LST, C proposes a finding, D checks it, and E submits the final AI judgment to Ken. The public A/B/C/D prompts specify **roles only**. Each can be pasted into a separate chat and paired with its [required case packet](README.md#start-here--copy-and-paste-courtroom-workflow-role-only-prompts). GitHub publication is handled separately under the publication runbook. **Any AI may be assigned to any role**; the roles, required evidence, and source disclosures stay the same. Fresh chats do not guarantee the absence of private account-level context; each examiner must disregard unrelated personal history where possible and disclose material context that cannot be excluded.
 
 ## Rotation and isolation
 
@@ -55,7 +56,7 @@ ChatGPT (Codex) serves as the nonvoting Board administrator. It gives each exami
 4. The assigned defender receives the whole case and builds **Revision Resistance**: the strongest honest case for keeping the existing claim and the exact reasons that would require conceding it.
 5. The independent adjudicator reads both cases and the decisive texts, weighs positive biblical support for **both** propositions, documents misreadings and open questions, and recommends the smallest faithful correction.
 6. The independent verifier independently checks the judge's evidence, including omissions and source access. A material discrepancy goes back for another visible adjudication; **do not average contradictory verdicts into a compromise**.
-7. Publish the exact role record, case map, finding, verification, limitations, and any unresolved dissent. Maintain the issue summary under the [continuing review procedure](../CONTRIBUTING.md#continuing-review-and-issue-status), keeping the substantive issue open and unlocked by default; do not confuse an AI reply with administrative approval.
+7. After the response window in the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge), Berean issues a separate ruling on each point. Preserve the four reports. With publication authorization, publish the judgment, exact role record, case map, finding, verification, limitations, and any unresolved dissent. Maintain the issue summary under the [continuing review procedure](../CONTRIBUTING.md#continuing-review-and-issue-status), keeping the substantive issue open and unlocked by default; do not confuse an AI reply with administrative approval.
 8. Only an authorized, verified change to the **current Drive governing files**, with historical preservation and revision record, may become a new official LST version; then independently publish and verify the GitHub counterpart. A written recommendation is not an edit.
 
 ### Two decisions, not one

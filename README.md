@@ -42,7 +42,7 @@ Choose **one of four paths**. Each has its own table of contents and moves forwa
 
 **Challenge issues are continuing topic records.** Substantive issues remain open and unlocked by default. Any contributor may add relevant evidence, arguments, questions, or corrections without a fixed reply limit or response deadline. A maintained summary records the present position, review status or verdict, evidence, and unresolved questions separately from the issue's open state. See the [continuing review rules](CONTRIBUTING.md#continuing-review-and-issue-status) for human review, administrative exceptions, and moderation.
 
-The [LST Biblical Review Board](REVIEW/README.md) uses four separately instructed AI roles for substantive challenges. Read the [rules for findings and responses](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge). AI has no theological authority.
+The [LST Biblical Review Board](REVIEW/README.md) uses four AI examiners and a separate [final AI reviewer, The Berean Judge](REVIEW/PROMPT_E_BEREAN.md), for new substantive rounds. Read the [rules for findings and responses](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge). AI has no theological authority.
 
 ## What makes LST different?
 

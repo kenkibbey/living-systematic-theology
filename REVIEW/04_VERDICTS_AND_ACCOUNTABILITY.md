@@ -17,7 +17,7 @@ Substantive challenge issues remain open and unlocked by default under the [cont
 
 ## Required public evidence
 
-Every actual review should record the issue, quoted claim and version, challenger’s original biblical argument, defender’s strongest biblical case, independently verified controlling passages, the independent judge’s finding, and the verifier’s substantive objections or concurrence. Each AI role must record its provider/model if known, prompt version, input materials, date, and the evidence it could not independently check.
+Every actual review should record the issue, quoted claim and version, challenger’s original biblical argument, defender’s strongest biblical case, independently verified controlling passages, C’s provisional finding, D’s objections or concurrence, and [Berean’s final judgment](PROMPT_E_BEREAN.md). Each AI role must record its provider/model if known, prompt version, input materials, date, and the evidence it could not independently check.
 
 The report should separate **what the criticism demonstrated** from **what the current LST claim positively proved**. It should also show any surviving objection, source dispute, recommended change, and impact on other LST doctrines. Provide the reasoned finding, not a numerical vote of four AI systems.
 
@@ -25,11 +25,13 @@ The record must not claim that any specific AI ran until its actual run has been
 
 ## What happens if the two independent models disagree?
 
-The judge’s reasoning is examined against the verifier’s specific objections. A real error should result in a new, visibly documented assessment—not an averaged compromise or a quiet change in result. Some issues will remain unresolved.
+C’s reasoning is examined against the verifier’s specific objections. A real error should result in a new, visibly documented assessment—not an averaged compromise or a quiet change in result. Some issues will remain unresolved.
 
 Changing the order of the two positions and checking whether the finding changes is useful when feasible, though it cannot eliminate all model bias.
 
 ## Who controls publication?
+
+Ken accepts or declines the final AI judgment. Preserve the exact decision, dissent and implementation status under the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge).
 
 The human repository owner still manages access, sensitive data, version history, and authorized publication. This is **not a claim that humans have literally disappeared from the process**. The intended theological assessment comes from an independent, openly checked review, rather than a private owner opinion. A disagreement by the owner should be disclosed as such and subject to further biblical examination; it cannot be disguised as the independent judge’s finding.
 

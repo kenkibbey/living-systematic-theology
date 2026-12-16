@@ -17,16 +17,17 @@ The [official continuing review policy](../CONTRIBUTING.md#continuing-review-and
 
 ## Start here — copy-and-paste courtroom workflow (role-only prompts)
 
-The four public prompts below are **job descriptions**, not commands to create an issue, access an account, edit LST, or publish a verdict. You may use your **own AI providers**. **You choose which AI serves each role.** The same four public prompts work with any AI capable of reading the necessary evidence; provider choice does not change the biblical standard.
+The five public prompts below are **job descriptions**, not commands to create an issue, access an account, edit LST, or publish a verdict. You may use your **own AI providers**. **You choose which AI serves each role.** The same four public prompts work with any AI capable of reading the necessary evidence; provider choice does not change the biblical standard.
 
-Think of the process as a courtroom: **A is counsel for the challenger** (strongest defensible case against LST); **B is counsel for LST** (Revision Resistance and strongest defensible case for retaining its current formulation); **C is the judge** (independent, provisional assessment of both); **D is the judicial reviewer** (independent checks of the judge's reasoning and sources). The owner decides whether to adopt any recommendation, subject to Scripture and the public challenge procedure.
+Think of the process as a courtroom: **A is counsel for the challenger** (strongest defensible case against LST); **B is counsel for LST** (Revision Resistance and strongest defensible case for retaining its current formulation); **C is the provisional adjudicator** (independent, provisional assessment of both); **D is the judicial reviewer** (independent checks of the judge's reasoning and sources). **E, The Berean Judge, gives the final AI judgment** after verification and the response window. Ken accepts or declines the judgment and controls publication and edits to LST.
 
-**Use four separate chat threads:**
+**Use five separate sessions for new rounds:**
 
 1. **Thread A:** Paste [Prompt A](PROMPT_A_CHALLENGE_ADVOCATE.md), then supply **your own original issue/draft, the exact challenged current LST text and version, Scripture, and source materials**. Ask for the strongest fair formulation of your case; inspect the result before submitting any issue. Your own words and AI additions must be distinguishable.
 2. **Thread B:** Paste [Prompt B](PROMPT_B_LST_DEFENDER.md), then supply **your original unedited challenge, current LST source and grades, and A's complete report**, plus relevant sources and prior public rebuttals. This thread builds the strongest honest retention case; it does not decide the verdict.
 3. **Thread C:** Paste [Prompt C](PROMPT_C_INDEPENDENT_ADJUDICATOR.md), then supply **the original challenge, the current LST version, the full A and B reports, and the decisive source documents**. It independently checks the evidence and produces a provisional J1–J9 adjudication.
 4. **Thread D:** Paste [Prompt D](PROMPT_D_INDEPENDENT_VERIFIER.md), then supply **the original challenge, the current LST source, complete A, B and C reports, the relevant biblical/source texts and public prompt versions**. It independently checks the proposed judgment. Without access to decisive sources, it must label its result *incomplete*, not verified.
+5. **Thread E:** Follow [Berean’s two-stage instructions](PROMPT_E_BEREAN.md). Provide the original evidence first and seal the preliminary assessment before providing A–D’s reports and the response record.
 
 **Bias control is already built into every copyable prompt.** The first instruction inside **each** Prompt A, B, C, and D requires the AI to disregard unrelated user history, memories, personal theology, preferences, and prior conversations, and to base its analysis on the actual case evidence. **Users do not need to paste a separate bias-control instruction.** Fresh or temporary chats with memory/customization disabled where available further reduce contamination, but cannot override hidden system or account-level context. Each AI must disclose material additional context and cannot claim guaranteed neutrality. Use a separate defender conversation for Prompt B, outside the private T.A.I.T. project; disclose any genuinely additional inputs or context if present.
 
@@ -40,11 +41,11 @@ Read each chapter through, then use its **Continue** link at the *end*. To go el
 | --- | --- | --- |
 | 1 | [Purpose and safeguards](01_PURPOSE_AND_SAFEGUARDS.md) | What is independent, what is not, and what humans still do |
 | 2 | [How Scripture is interpreted](02_SCRIPTURE_INTERPRETATION.md) | Exact seven-stage grammatical, historical, literary, and canonical method |
-| 3 | [Four AI roles and the workflow](03_ROLES_AND_WORKFLOW.md) | Challenger's advocate, LST defender, independent adjudicator, separate verifier |
+| 3 | [Four examiners and the final judge](03_ROLES_AND_WORKFLOW.md) | Challenger's advocate, LST defender, independent adjudicator, separate verifier |
 | 4 | [Verdicts, corrections, and the public record](04_VERDICTS_AND_ACCOUNTABILITY.md) | How evidence is weighed, contradictory claims handled, and findings published |
 | 5 | [Prompt A: challenger's advocate](PROMPT_A_CHALLENGE_ADVOCATE.md) | Reusable, provider-neutral challenge-side role |
 | 6 | [Prompt B: LST defender](PROMPT_B_LST_DEFENDER.md) | Reusable, provider-neutral Revision Resistance role |
-| 7 | [Prompt C: independent judge](PROMPT_C_INDEPENDENT_ADJUDICATOR.md) | Reusable, provider-neutral adjudication role |
+| 7 | [Prompt C: provisional adjudicator](PROMPT_C_INDEPENDENT_ADJUDICATOR.md) | Reusable, provider-neutral adjudication role |
 | 8 | [Prompt D: independent verifier](PROMPT_D_INDEPENDENT_VERIFIER.md) | Reusable, provider-neutral source-verification role |
 
 ### A two-minute overview
@@ -53,7 +54,7 @@ Read each chapter through, then use its **Continue** link at the *end*. To go el
 2. **The AI assigned Prompt B** defends current LST as strongly as Scripture honestly permits and must concede a real defeat.
 3. A **fresh, separately prompted AI** weighs the strongest arguments of both sides, **without being told to preserve LST**.
 4. A **different model in a fresh session** checks the adjudicator's source work, hidden assumptions, fairness, and conclusions.
-5. The recommendation, verification, disagreements, and remaining uncertainties are publicly recorded. ChatGPT (Codex) coordinates the four examinations and preserves the record without a vote. Ken Kibbey retains publication and revision authority. See [who oversees the review](../CONTRIBUTING.md#who-oversees-the-review).
+5. [Berean](PROMPT_E_BEREAN.md) issues the final AI judgment after the response window for Ken to accept or decline. The judgment, recommendation, verification, disagreements, and remaining uncertainties are publicly recorded. ChatGPT (Codex) coordinates the four examinations and preserves the record without a vote. Ken Kibbey retains publication and revision authority. See [who oversees the review](../CONTRIBUTING.md#who-oversees-the-review).
 
 **Role choice:** The person running the review may select **any AI for A, B, C, or D**. Each role must operate in a separate conversation, with full source packets and disclosed limitations. Different providers can reduce shared-model bias when available, but the public prompts do not require a specific brand. No model's output is theological authority.
 
